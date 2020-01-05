@@ -4,7 +4,8 @@ contains 1 class : Graph_Algo
 
 ans 1 interface: 
 graph_algorithms
-### dataStructure: contains 3 classes: DGraph, DNode, DEdge
+### dataStructure: 
+contains 3 classes: DGraph, DNode, DEdge
 
 and 3 interfaces: 
 graph, node_data, edge_data.
