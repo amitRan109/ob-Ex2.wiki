@@ -1,8 +1,12 @@
 ### fields
 int src, int dest, double weight, string info, int tag.
+
 src, dest: the edge is from node src to node dest (represent by their keys).
+
 weight: the cost cross this edge
+
 info, tag: helps to algorithms action (used in algorithms class).
+
 ### public DEdge () 
 default constructor that create new edge
 ### public DEdge (int src, int dest, double weight) 
