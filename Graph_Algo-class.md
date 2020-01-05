@@ -1,3 +1,5 @@
+### fields
+graph g. g is object type graph and all function in this class are check on it. 
 ### public void init(graph g)
 make new graph_algo from graph g
 ### public graph copy()
