@@ -5,7 +5,7 @@ key, location: the name of the node, and it's location on the graph (represent b
 
 info, weight, tag: helps to algorithms action (used in algorithms class).
 
-map: hashmap that save all the edges going out this node.
+map: hashmap that saves all the edges going out this node.
 ### public DNode ()
 default constructor that create new node.
 ### public DNode (int key, String info, Point3D location)
