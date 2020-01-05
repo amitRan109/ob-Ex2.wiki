@@ -17,7 +17,7 @@ add edge to the hashmap.
 ### public edge_data removeEdge(int dest) 
 remove edge from the hashmap.
 ### public int getSize ()
-return the number of edge sgoing out this node.
+return the number of edges going out this node.
 ### public Collection <edge_data> getE()
 return collection of the edges going out this node.
 ### getters and setters
